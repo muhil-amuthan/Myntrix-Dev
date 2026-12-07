@@ -3,7 +3,7 @@
 **Myntrix Dev** is an early-stage project for exploring an autonomous GitHub issue-to-pull-request development workflow. The intended experience is to help a developer move from a clearly described repository issue toward a proposed code change that can be inspected and reviewed.
 
 > **Project status:** Early-stage / under development. This repository does not yet document a verified, runnable implementation. The description below explains the project goal, not a claim that every planned capability is already available.
-
+ 
 ## The idea
 
 A developer selects or creates a GitHub issue. The system is intended to help interpret the task, inspect relevant repository context, propose an implementation, and prepare a pull request for human review.
