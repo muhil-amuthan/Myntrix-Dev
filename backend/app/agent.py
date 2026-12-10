@@ -5,6 +5,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 from github import Github, Auth
+from github.GithubException import UnknownObjectException
 from openai import OpenAI
 from .config import get_settings
 from .security import validate_patch_paths
@@ -84,7 +85,11 @@ def process_issue(repository: str, issue_number: int) -> dict:
     if issue.pull_request or issue.state != "open":
         raise ValueError("Only open GitHub issues can be processed.")
     branch = f"myntrix/issue-{issue_number}"
-    if repo.get_git_ref(f"heads/{branch}"):
+    try:
+        repo.get_git_ref(f"heads/{branch}")
+    except UnknownObjectException:
+        pass
+    else:
         raise ValueError(f"Branch {branch} already exists. Inspect it before retrying.")
 
     workspace = Path(tempfile.mkdtemp(prefix="myntrix-"))
