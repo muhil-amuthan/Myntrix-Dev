@@ -1,5 +1,11 @@
 # Myntrix Dev
 
+## 🔗 Project Links
+
+- **Live Demo:** Not publicly deployed yet. Use the local setup instructions in this README.
+- **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/Myntrix-Dev)
+- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
+
 **Myntrix Dev** is an early-stage project for exploring an autonomous GitHub issue-to-pull-request development workflow. The intended experience is to help a developer move from a clearly described repository issue toward a proposed code change that can be inspected and reviewed.
 
 > **Project status:** Early-stage / under development. This repository does not yet document a verified, runnable implementation. The description below explains the project goal, not a claim that every planned capability is already available.
